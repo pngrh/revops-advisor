@@ -41,7 +41,7 @@ Titles are not standard, so read the scope. Our working definitions (judgment):
 - Head (or Director, VP): owns the function and the plan. Makes or arbitrates trade-offs with sales, finance, marketing and customer success, and builds a team.
 A first hire can be either. Decide on authority and scope first, then choose the title.
 
-Observed in a small sample read in December 2026 (23 leader postings at fast-growing companies; not a market benchmark; several closed): the three Lead postings asked for 4 to 5 years and showed about $140K to $215K. Most Head, Director and VP postings asked for more experience. At least four postings were first RevOps hires, under either title. Pay ranges overlap and may mix base and total target pay.
+Observed in a small sample read in December 2026 (26 leader postings at fast-growing companies; not a market benchmark; several closed): the three Lead postings asked for 4 to 5 years and showed about $140K to $215K. Most Head, Director and VP postings asked for more experience. At least five postings were first RevOps hires, under either title. Pay ranges overlap and may mix base and total target pay.
 
 ### If the user is hiring
 Before writing the job, answer: Who makes the final call on quotas, territories and pay plans? Will this person have reports within 12 to 18 months, and is the budget approved? Is the main need to build the mechanics or to set direction with executives? Then state in the posting: who the role reports to, what it decides, what it only recommends, hands-on share, team now and planned, first-year outcomes and pay range.
