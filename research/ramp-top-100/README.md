@@ -2,6 +2,8 @@
 
 **Current as of December 29, 2026.** Researched December 28-29. Some entries come from stored copies saved earlier, and postings may have changed or closed since. Company list: [Ramp Rate Top 100](https://ramp.com/ramp-rate-top-100), which ranks growth in adoption among Ramp's business customers (October 2025 to October 2026).
 
+Job postings expire. Some links may stop working; the details here were recorded as of December 29, 2026.
+
 **Full table: [companies.csv](companies.csv)**
 
 ## The question
