@@ -2,7 +2,13 @@
 
 Design RevOps around the business plan. Assess it against the business plan. Only then decide how to resource it.
 
-Three skills for revenue operations across marketing, sales and customer success. Each works on its own.
+RevOps advisor is a free Claude plugin for CEOs, revenue leaders and RevOps leaders who are working out what their revenue operations team needs to do to deliver the business plan.
+
+It is not software to install on your systems. It is a set of written instructions that guides Claude through a working method: Claude asks about your company, your plan and how you sell, then helps you decide what RevOps should own, where the biggest gaps are and how to staff the work with people and AI. It starts from the outcomes you need, not from a headcount ratio.
+
+## The three skills
+
+Revenue operations here covers marketing, sales and customer success. Each skill works on its own.
 
 | Skill | Ask it | What you get |
 |---|---|---|
@@ -11,6 +17,8 @@ Three skills for revenue operations across marketing, sales and customer success
 | revops-sizing | How many people do we need? | A benchmark range, or an estimate built from your workload |
 
 ## Try it
+
+Add the plugin in Claude, start a new chat and type one of these:
 
 - "Give me a quick view of our RevOps. Our biggest problem is ___."
 - "Help us set up RevOps for next year's revenue plan."
