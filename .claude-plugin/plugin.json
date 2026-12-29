@@ -1,0 +1,7 @@
+{
+  "name": "revops-advisor",
+  "version": "0.5.1",
+  "description": "Design, assess and size revenue operations around your business plan.",
+  "author": { "name": "Panigrahi" },
+  "license": "MIT"
+}
